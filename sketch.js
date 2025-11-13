@@ -19,7 +19,7 @@ let bikePosX = 0;
 let bikePosY = 1;
 
 function setup() {
-  createCanvas(1200, 800);
+  createCanvas(450, 300);
   trailPosX2 = width;
   bgPosX2 = width;
 }
