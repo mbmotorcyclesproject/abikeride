@@ -28,10 +28,10 @@ function setup() {
 
 // carregando assets
 function preload() {
-  backgroundImage = loadImage("assets/sunset-og.png");
-  trail = loadImage("assets/trail-og.png");
-  bike = loadImage("assets/bike-og.png");
-  bikeShadow = loadImage("assets/shadow-og.png");
+  backgroundImage = loadImage("sunset-og.png");
+  trail = loadImage("trail-og.png");
+  bike = loadImage("bike-og.png");
+  bikeShadow = loadImage("shadow-og.png");
 }
 
 
